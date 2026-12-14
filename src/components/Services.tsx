@@ -20,6 +20,13 @@ const services = [
       'Conversion-focused design and flawless development for a seamless user experience across all devices.',
     delay: 'delay-300',
   },
+  {
+    num: '04',
+    title: 'Strategy',
+    description:
+      'Competitor intelligence, market research, and growth systems tailored to turn insights into measurable business results.',
+    delay: 'delay-400',
+  },
 ];
 
 export default function Services() {

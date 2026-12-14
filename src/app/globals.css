@@ -187,6 +187,7 @@ h6 {
   line-height: 1;
   letter-spacing: -0.04em;
   margin-bottom: 8px;
+  font-variant-numeric: tabular-nums;
 }
 
 .stat-item p {
@@ -467,7 +468,13 @@ h6 {
 
 @media (min-width: 768px) {
   .services-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1120px) {
+  .services-grid {
+    grid-template-columns: repeat(4, 1fr);
   }
 }
 
@@ -1716,6 +1723,187 @@ h6 {
   .bento-span-8 {
     grid-column: span 8;
     aspect-ratio: 16 / 9;
+  }
+}
+
+/* About Section & Global Reach Map */
+.about-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .about-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    gap: 56px;
+  }
+}
+
+.about-copy {
+  max-width: 600px;
+}
+
+.bg-paper .stats-row {
+  border-top-color: rgba(33, 35, 29, 0.1);
+}
+
+.global-map-card {
+  background-color: rgba(33, 35, 29, 0.025);
+  border: 1px solid rgba(33, 35, 29, 0.09);
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.global-map-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.global-map-eyebrow {
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-ink);
+  opacity: 0.6;
+}
+
+.global-map-count {
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--color-ink);
+  opacity: 0.85;
+}
+
+.global-map-canvas {
+  width: 100%;
+  overflow: hidden;
+}
+
+.global-map-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.global-map-land path {
+  fill: rgba(33, 35, 29, 0.14);
+  stroke: rgba(33, 35, 29, 0.08);
+  stroke-width: 0.75;
+  stroke-linejoin: round;
+}
+
+.global-map-arc {
+  fill: none;
+  stroke: rgba(33, 35, 29, 0.2);
+  stroke-width: 1.1;
+  stroke-dasharray: 3 4;
+  transition: stroke var(--transition-base), stroke-width var(--transition-base), opacity var(--transition-base);
+}
+
+.global-map-arc.is-active {
+  stroke: var(--color-ink);
+  stroke-width: 1.6;
+  stroke-dasharray: none;
+}
+
+.global-map-pin {
+  cursor: pointer;
+  outline: none;
+  transition: opacity var(--transition-base);
+}
+
+.global-map-pin.is-dimmed {
+  opacity: 0.35;
+}
+
+.global-map-pin-ring {
+  fill: rgba(33, 35, 29, 0.14);
+  transition: r var(--transition-base), fill var(--transition-base);
+}
+
+.global-map-pin.is-active .global-map-pin-ring {
+  fill: rgba(33, 35, 29, 0.24);
+}
+
+.global-map-pin-core {
+  fill: var(--color-ink);
+  transition: r var(--transition-base);
+}
+
+.global-map-pin-label {
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 600;
+  fill: var(--color-ink);
+  letter-spacing: 0.01em;
+  user-select: none;
+  paint-order: stroke;
+  stroke: var(--color-paper);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+
+.global-map-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(33, 35, 29, 0.08);
+}
+
+.global-map-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border-radius: 100px;
+  border: 1px solid rgba(33, 35, 29, 0.14);
+  background-color: transparent;
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color var(--transition-base), color var(--transition-base), border-color var(--transition-base);
+}
+
+.global-map-pill-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: currentColor;
+  opacity: 0.65;
+}
+
+.global-map-pill:hover,
+.global-map-pill.is-active {
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+  border-color: var(--color-ink);
+}
+
+.global-map-pill:hover .global-map-pill-dot,
+.global-map-pill.is-active .global-map-pill-dot {
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .global-map-card {
+    padding: 18px;
+  }
+
+  .global-map-pin-label {
+    font-size: 12px;
   }
 }
 
