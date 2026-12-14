@@ -15,9 +15,9 @@ interface MarketLocation {
 }
 
 const SVG_W = 720;
-const SVG_H = 340;
-const PAD_X = 20;
-const PAD_Y = 24;
+const SVG_H = 315;
+const PAD_X = 6;
+const PAD_Y = 14;
 
 function project(lon: number, lat: number): { x: number; y: number } {
   const x = PAD_X + ((lon + 168) / 348) * (SVG_W - PAD_X * 2);
@@ -279,8 +279,8 @@ export default function GlobalMap() {
   return (
     <div className="global-map-card fade-up delay-200">
       <div className="global-map-header">
-        <span className="global-map-eyebrow">Global Presence</span>
-        <span className="global-map-count">5 Countries</span>
+        <span className="global-map-eyebrow">Global presence</span>
+        <span className="global-map-count">5 countries</span>
       </div>
 
       <div className="global-map-canvas">
@@ -330,7 +330,7 @@ export default function GlobalMap() {
                   onClick={() => setActiveId(isActive ? null : market.id)}
                   role="button"
                   tabIndex={0}
-                  aria-label={`${market.name} — ${market.region}`}
+                  aria-label={`${market.name}, ${market.region}`}
                   onKeyDown={(e) => {
                     if (e.key === 'Enter' || e.key === ' ') {
                       e.preventDefault();

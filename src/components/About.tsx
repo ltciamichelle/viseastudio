@@ -7,9 +7,9 @@ export default function About() {
       <div className="container">
         <div className="about-layout">
           <div className="about-copy">
-            <span className="text-eyebrow fade-up">Our Studio</span>
+            <span className="text-eyebrow fade-up">Our studio</span>
             <h2 className="text-h2 fade-up delay-100" style={{ marginTop: '16px' }}>
-              We partner with ambitious leaders to build brands and digital experiences that inspire confidence.
+              We partner with ambitious leaders to build brands and digital experiences that inspire confidence
             </h2>
           </div>
 
@@ -19,21 +19,21 @@ export default function About() {
         <div className="stats-row fade-up delay-200">
           <div className="stat-item">
             <h3>
-              <AnimatedCounter target={10} suffix="+" duration={1300} />
+              <AnimatedCounter target={10} suffix="+" duration={1200} />
             </h3>
-            <p>Clients Worldwide</p>
+            <p>Clients worldwide</p>
           </div>
           <div className="stat-item">
             <h3>
-              <AnimatedCounter target={4} suffix="+" duration={1000} />
+              <AnimatedCounter target={4} suffix="+" duration={950} />
             </h3>
-            <p>Years of Excellence</p>
+            <p>Years of excellence</p>
           </div>
           <div className="stat-item">
             <h3>
-              <AnimatedCounter target={5} suffix="+" duration={1100} />
+              <AnimatedCounter target={5} suffix="+" duration={1050} />
             </h3>
-            <p>Industries Served</p>
+            <p>Industries served</p>
           </div>
         </div>
       </div>
