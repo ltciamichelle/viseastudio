@@ -60,9 +60,6 @@ export default function Navbar() {
             <Link href="#services" className="link-underline">
               Services
             </Link>
-            <Link href="#work" className="link-underline">
-              Work
-            </Link>
             <Link href="#process" className="link-underline">
               Process
             </Link>
@@ -102,9 +99,6 @@ export default function Navbar() {
         <div className="mobile-drawer-links">
           <Link href="#services" onClick={closeMenu}>
             Services
-          </Link>
-          <Link href="#work" onClick={closeMenu}>
-            Work
           </Link>
           <Link href="#process" onClick={closeMenu}>
             Process

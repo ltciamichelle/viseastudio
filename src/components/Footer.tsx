@@ -37,9 +37,6 @@ export default function Footer() {
                   <Link href="#services">Services</Link>
                 </li>
                 <li>
-                  <Link href="#work">Work</Link>
-                </li>
-                <li>
                   <Link href="#process">Process</Link>
                 </li>
               </ul>
